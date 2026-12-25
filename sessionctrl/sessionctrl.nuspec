@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>sessionctrl</id>
+    <version>0.114.5</version>
+    <title>SessionCTRL (Install)</title>
+    <authors>Avraham Chocron</authors>
+    <owners>avicho101</owners>
+    <packageSourceUrl>https://github.com/avicho101/sessionctrl-chocolatey/tree/main/sessionctrl</packageSourceUrl>
+    <projectUrl>https://sessionctrl.pages.dev</projectUrl>
+    <projectSourceUrl>https://github.com/avicho101/SessionCTRL</projectSourceUrl>
+    <docsUrl>https://github.com/avicho101/SessionCTRL#readme</docsUrl>
+    <bugTrackerUrl>https://github.com/avicho101/SessionCTRL/issues</bugTrackerUrl>
+    <licenseUrl>https://github.com/avicho101/SessionCTRL/blob/main/LICENSE</licenseUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/avicho101/SessionCTRL@v0.114.5/src/SessionCTRL.App/Assets/LogoMark.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <copyright>Copyright (c) 2026 Avraham Chocron</copyright>
+    <tags>sessionctrl rdp ssh sftp scp powershell remote-desktop session-manager windows admin-tools password-vault mit</tags>
+    <summary>Offline-first Windows workspace for RDP, SSH, SFTP/SCP and PowerShell sessions with network and Windows admin tools and an encrypted local password vault.</summary>
+    <description>
+SessionCTRL is an offline-first Windows desktop workspace for RDP, SSH, SFTP/SCP and PowerShell sessions. It includes built-in network and Windows admin tools, visual shortcuts, and an encrypted local password vault.
+
+This package installs the per-machine 64-bit MSI of SessionCTRL. It requires Windows 10 version 2004 (build 19041) or later, or Windows 11, on x64. The Microsoft Edge WebView2 Runtime is required for the SSH/PowerShell terminals and shortcut previews.
+
+SessionCTRL is free and open source software, licensed under the MIT License. No account, cloud service, or telemetry is required. User data is stored in `%LOCALAPPDATA%\SessionCTRL` and is kept when the application is uninstalled.
+
+This is an official package maintained by the software author, Avraham Chocron (GitHub: avicho101).
+    </description>
+    <releaseNotes>https://github.com/avicho101/SessionCTRL/releases/tag/v0.114.5</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
